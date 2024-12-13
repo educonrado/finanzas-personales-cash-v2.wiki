@@ -47,7 +47,7 @@ firebase.auth().signInWithPopup(provider)
     console.error(error);
   }); 
 ```
-3. **Base de datos**:
+### Base de datos
 ```javascript
 import firebase from 'firebase/app';
 import 'firebase/firestore';
@@ -62,3 +62,34 @@ db.collection('usuarios').doc(userId).set({
   transacciones: []
 });
 ```
+
+### Diagrama de Arquitectura
+|-- Frontend (GitHub Pages)
+|   |-- Vue.js
+|
+|-- Backend (Firebase)
+|   |-- Firebase Authentication
+|   |-- Firestore Database
+|   |-- Firebase Hosting (opcional para backend)
+|   |-- Firebase Cloud Functions (opcional)
+
+
+###Reglas de Seguridad
+```javascript
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /usuarios/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
+```
+
+## Escalabilidad y Costos
+
+**Plan Gratuito**: Firebase ofrece un plan gratuito generoso que cubre las necesidades iniciales del proyecto.
+
+**Monetización**: A medida que los usuarios aumenten, se puede implementar un modelo de suscripción para cubrir los costos adicionales de almacenamiento y uso de recursos.
+
+**Alertas de Costos**: Configurar alertas en Firebase para monitorear el uso y los costos.
+

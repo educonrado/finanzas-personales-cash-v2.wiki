@@ -74,7 +74,8 @@ db.collection('usuarios').doc(userId).set({
 |   |-- Firebase Cloud Functions (opcional)
 
 
-###Reglas de Seguridad
+
+### Reglas de Seguridad
 ```javascript
 service cloud.firestore {
   match /databases/{database}/documents {

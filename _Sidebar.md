@@ -8,7 +8,6 @@
 - [Diagramas UML](Diagramas-UML)
 
 ## [Arquitectura](Arquitectura)
-- [Introducción](Introducción)
 - [Componentes del Sistema](Componentes-del-Sistema)
 
 ## [Desarrollo](Desarrollo)

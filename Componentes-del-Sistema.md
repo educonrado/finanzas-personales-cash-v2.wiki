@@ -48,8 +48,7 @@ firebase.auth().signInWithPopup(provider)
   }); 
 ```
 3. **Base de datos**:
-   ```javascript
-
+```javascript
 import firebase from 'firebase/app';
 import 'firebase/firestore';
 
@@ -62,5 +61,4 @@ db.collection('usuarios').doc(userId).set({
   email: "juan@example.com",
   transacciones: []
 });
-
- ```
+```

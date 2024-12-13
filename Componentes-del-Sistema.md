@@ -46,6 +46,7 @@ firebase.auth().signInWithPopup(provider)
   .catch((error) => {
     console.error(error);
   }); ```
+
 3. **Base de datos**:
    ```javascript
 

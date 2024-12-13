@@ -64,6 +64,7 @@ db.collection('usuarios').doc(userId).set({
 ```
 
 ### Diagrama de Arquitectura
+```plaintext
 |-- Frontend (GitHub Pages)
 |   |-- Vue.js
 |
@@ -72,7 +73,7 @@ db.collection('usuarios').doc(userId).set({
 |   |-- Firestore Database
 |   |-- Firebase Hosting (opcional para backend)
 |   |-- Firebase Cloud Functions (opcional)
-
+```
 
 
 ### Reglas de Seguridad

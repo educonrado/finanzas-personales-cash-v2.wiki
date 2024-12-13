@@ -45,4 +45,21 @@ firebase.auth().signInWithPopup(provider)
   })
   .catch((error) => {
     console.error(error);
-  });
+  }); ```
+3. **Base de datos**:
+   ```javascript
+
+import firebase from 'firebase/app';
+import 'firebase/firestore';
+
+const db = firebase.firestore();
+
+const userId = firebase.auth().currentUser.uid;
+
+db.collection('usuarios').doc(userId).set({
+  nombre: "Juan",
+  email: "juan@example.com",
+  transacciones: []
+});
+
+ ```

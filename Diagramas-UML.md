@@ -1,13 +1,4 @@
-@startuml
-actor Usuario
-actor Administrador
-
-Usuario --> (Registrar Ingresos)
-Usuario --> (Registrar Gastos)
-Usuario --> (Visualizar Balance)
-Usuario --> (Generar Informes)
-Administrador --> (Gestionar Usuarios)
-@enduml
+![image](https://github.com/user-attachments/assets/4e673a69-c69a-4650-9c0b-684a6a7ff3b0)
 
 @startuml
 class Cuenta {

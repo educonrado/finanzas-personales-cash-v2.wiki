@@ -1,0 +1,2 @@
+## Introducción
+Este documento describe la arquitectura del sistema para la aplicación de finanzas personales, destacando el uso de Firebase como la tecnología backend seleccionada y GitHub Pages para el alojamiento del frontend con Vue.js. Se incluyen las razones de esta elección, la estructura de los componentes y las configuraciones necesarias para su implementación.
